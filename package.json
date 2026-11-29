@@ -1,0 +1,6 @@
+{
+  "name": "engine-lab",
+  "private": true,
+  "scripts": { "build": "esbuild src/main.js --bundle --minify --format=iife --outfile=app.js && cp src/index.html index.html" },
+  "devDependencies": { "esbuild": "^0.24.0", "three": "0.170.0" }
+}
